@@ -1,0 +1,47 @@
+<!--
+ * @Description: 
+ * @Author: HuFoYang
+ * @Date: 2022-12-15 09:30:28
+ * @LastEditTime: 2023-01-04 15:09:26
+ * @LastEditors: HuFoYang
+ * @Reference: 
+-->
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="icon" href="<%= BASE_URL %>favicon.ico">
+    <title><%= htmlWebpackPlugin.options.title %></title>
+    <script src="/static/iconfont.js"></script>
+    <!-- <link href="https://fonts.googleapis.com/css?family=Roboto:100,300,400,500,700,900" rel="stylesheet"> -->
+    
+    <!-- Luckysheet CSS (必须在Vue之前) -->
+    <!-- 本地引入 Luckysheet CSS -->
+  <!-- <link rel='stylesheet' href='<%= BASE_URL %>luckysheet/plugins/css/pluginsCss.css'/>
+  <link rel="stylesheet" href='<%= BASE_URL %>luckysheet/plugins/plugins.css'>
+  <link rel="stylesheet" href='<%= BASE_URL %>luckysheet/css/luckysheet.css'>
+  <link rel="stylesheet" href='<%= BASE_URL %>luckysheet/assets/iconfont/iconfont.css'> -->
+  <link rel='stylesheet' href='./cdn//luckysheet@latest/dist/plugins/css/pluginsCss.css' />
+    <link rel='stylesheet' href='./cdn//luckysheet@latest/dist/plugins/plugins.css' />
+    <link rel='stylesheet' href='./cdn//luckysheet@latest/dist/css/luckysheet.css' />
+    <link rel='stylesheet' href='./cdn//luckysheet@latest/dist/assets/iconfont/iconfont.css' />
+    <script src="./cdn//luckysheet@latest/dist/plugins/js/plugin.js"></script>
+  
+    <!-- rollup luckysheet.js -->
+    <script src="./cdn//luckysheet@latest/dist/luckysheet.umd.js"></script>
+  </head>
+  <body style="position: relative">
+    <noscript>
+      <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
+    </noscript>
+    <div id="appJXZL"></div>
+ 
+    <!-- 本地引入 Luckysheet JS -->
+  <!-- <script src="<%= BASE_URL %>luckysheet/plugins/js/plugin.js"></script>
+  <script src="<%= BASE_URL %>luckysheet/luckysheet.umd.js"></script> -->
+
+    <!-- built files will be auto injected -->
+  </body>
+</html>
